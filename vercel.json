@@ -3,5 +3,11 @@
   "installCommand": "",
   "buildCommand": "",
   "outputDirectory": "public",
-  "rewrites": [{ "source": "/((?!assets/|favicon.ico|robots.txt|placeholder.svg).*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/((?!assets/|favicon.ico|robots.txt|placeholder.svg|privacidade|cookies).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "cleanUrls": true
 }
