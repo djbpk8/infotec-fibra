@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "cat logo-parts/logo.part-* > public/assets/logo-oJerdJlD.png",
+  "outputDirectory": "public",
+  "rewrites": [{ "source": "/((?!assets/|favicon.ico|robots.txt|placeholder.svg).*)", "destination": "/index.html" }]
+}
