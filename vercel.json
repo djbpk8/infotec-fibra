@@ -6,7 +6,7 @@
   "rewrites": [
     {
       "source": "/((?!assets/|favicon.ico|robots.txt|placeholder.svg|privacidade|cookies).*)",
-      "destination": "/index.html"
+      "destination": "/"
     }
   ],
   "cleanUrls": true
